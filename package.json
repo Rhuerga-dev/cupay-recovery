@@ -1,0 +1,12 @@
+{
+  "name": "cupay-recovery-exit",
+  "private": false,
+  "type": "module",
+  "description": "Move all USDC out of a CuPay account with its recovery key only (no CuPay server). See README.md.",
+  "license": "MIT",
+  "bin": { "cupay-recovery-exit": "exit.mjs" },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "viem": "2.58.10"
+  }
+}
